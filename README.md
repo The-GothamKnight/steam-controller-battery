@@ -1,3 +1,16 @@
+## Project discontinued
+
+This project is no longer actively maintained.
+
+Xenon now provides native Steam Controller battery monitoring, removing the need for this Millennium plugin.
+
+The repository is archived for historical reference.
+
+Thank you to everyone who used and supported this project.
+
+- [Xenon](https://xenon-app.com/)
+- [TGK Steam — Launcher & Battery](https://xenon-app.com/catalog/tgk-steam-launcher-battery/)
+
 # Steam Controller Battery
 
 Steam Controller Battery is a Millennium plugin that adds a battery indicator
